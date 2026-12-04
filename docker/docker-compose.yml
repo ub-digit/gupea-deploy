@@ -22,7 +22,7 @@ services:
       retries: 5
     <<: *default-restart
   solr:
-    image: docker.ub.gu.se/dspace/dspace-solr:dspace-8_x-$DSPACE_SOLR_VERSION
+    image: docker.ub.gu.se/dspace/dspace-solr:dspace-10_x-$DSPACE_SOLR_VERSION
     environment:
       - SOLR_HEAP=2g
     volumes:
@@ -36,7 +36,7 @@ services:
       retries: 5
     <<: *default-restart
   dspace:
-    image: docker.ub.gu.se/dspace:dspace-8_x-${DSPACE_VERSION}
+    image: docker.ub.gu.se/dspace:dspace-10_x-${DSPACE_VERSION}
     environment:
       JDK_JAVA_OPTIONS: "-XX:UseAVX=2"
     labels:
@@ -58,7 +58,7 @@ services:
     - '-c'
     - |
       /dspace/bin/dspace database migrate
-      java -jar /dspace/webapps/server-boot.jar --dspace.dir=/dspace
+      java -jar /dspace/webapps/server-boot.jar
     healthcheck:
       test: ["CMD-SHELL", "curl -f http://localhost:8080/server/ || exit 1"]
       interval: 15s
@@ -68,7 +68,7 @@ services:
       - '${DSPACE_HOST_PORT}:${DSPACE_PORT}'
     <<: *default-restart
   angular:
-    image: docker.ub.gu.se/dspace-angular:dspace-8_x-dev
+    image: docker.ub.gu.se/dspace-angular:dspace-10_x-dev
     environment:
       DSPACE_UI_HOST: 'angular'
       DSPACE_UI_PORT: 4000

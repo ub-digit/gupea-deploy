@@ -5,7 +5,7 @@ x-restart: &default-restart
 
 services:
   postgres:
-    image: dspace/dspace-postgres-pgcrypto:dspace-${DSPACE_POSTGRES_VERSION}
+    image: docker.io/postgres:15
     environment:
       POSTGRES_DB: "${POSTGRES_DB}"
       POSTGRES_USER: "${POSTGRES_USER}"

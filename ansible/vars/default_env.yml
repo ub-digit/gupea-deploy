@@ -1,5 +1,4 @@
 ---
-DSPACE_POSTGRES_VERSOIN: '{{ dspace_postgres_version }}'
 DSPACE_SOLR_VERSION: '{{ dspace_solr_version }}'
 DSPACE_VERSION: '{{ dspace_version }}'
 DSPACE_ANGULAR_VERSION: '{{ dspace_angular_version }}'

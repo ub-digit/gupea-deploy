@@ -1,8 +1,7 @@
 ---
 docker_git_revision: dspace-10
-dspace_version: release-2026.12.001
+dspace_version: release-2026.12.002
 dspace_solr_version: release-2026.12.001
-dspace_postgres_version: '8_x'
 dspace_angular_version: release-2026.12.001
 gupea_espikning_git_revision: release-2026.10.002
 gupea_dflow_import_git_revision: release-2026.11.001

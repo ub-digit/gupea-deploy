@@ -1,6 +1,6 @@
 ---
 docker_git_revision: master
-dspace_version: release-2026.09.003
+dspace_version: release-2026.12.001
 dspace_solr_version: release-2026.01.005
 dspace_postgres_version: '8_x'
 dspace_angular_version: release-2026.11.001

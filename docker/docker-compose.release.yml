@@ -84,6 +84,7 @@ services:
     environment:
       DSPACE_HOST: dspace
       DSPACE_PORT: '${DSPACE_PORT}'
+      DSPACE_OAI_PATH: '/server/oai/uppsok-adapter'
       RACK_ENV: "production"
     networks:
       - dspace-net
